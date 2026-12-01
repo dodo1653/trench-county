@@ -1,0 +1,12 @@
+{"out": [1024, 1024], "hfov": 62, "centre": [-0.12827,0.12827,-0.98341], "tile_vfov": 25.4,
+ "tiles": [
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257208470-91rdhi.jpg", "dir": [-0.4613,0.4196,-0.7818]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257210149-mbwhog.jpg", "dir": [-0.1169,0.4285,-0.8960]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257211689-y7nt2l.jpg", "dir": [0.2453,0.4196,-0.8739]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257213207-n0ilca.jpg", "dir": [-0.4904,0.1189,-0.8633]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257200854-k70scc.jpg", "dir": [-0.1283,0.1283,-0.9834]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257214948-01rraj.jpg", "dir": [0.2525,0.1189,-0.9603]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257216348-xi72bd.jpg", "dir": [-0.4715,-0.1934,-0.8604]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257218022-f5mnwa.jpg", "dir": [-0.1271,-0.1845,-0.9746]},
+  {"file": "C:/Users/<you>/.claude/projects/D--cooks/fc061f77-a1da-4010-bceb-6ace72af2e7e/tool-results/mcp-Roblox_Studio-blob-1792257219717-ttiroz.jpg", "dir": [0.2350,-0.1934,-0.9526]}
+ ]}
